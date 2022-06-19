@@ -17,4 +17,9 @@ Gabriela Ossenbach Sauter (UNED)
 ### Coordinación
 Arantxa Blázquez Pérez (UNED)
 
+### Entidades colaboradoras
+Patrimonio Nacional
+
+LINHD Laboratorio de Humanidades digitales UNED
+
 Contacto: [ablazquez@geo.uned.es](mailto:ablazquez@geo.uned.es)
