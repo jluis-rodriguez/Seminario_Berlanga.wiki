@@ -6,11 +6,13 @@ Jueves, 23 de junio
 ## Bloque 0: Introducción
 > - 9:30-10:00 José Luis Rodríguez Gómez (Patrimonio Nacional): Ante dominios diversos. Tecnologías para la integración.
 
-## Bloque I: Integración virtual de colecciones bibliográficas - 10:00-10:30 Pablo Andrés Escapa (RB): Colecciones dispersas: las crónicas generales manuscritas de la Real Biblioteca y la Biblioteca General Universitaria de Salamanca.
+## Bloque I: Integración virtual de colecciones bibliográficas
+> - 10:00-10:30 Pablo Andrés Escapa (RB): Colecciones dispersas: las crónicas generales manuscritas de la Real Biblioteca y la Biblioteca General Universitaria de Salamanca.
 > - 10:30-11:00 Oscar Lilao Franca (USAL): Los manuscritos de los Colegios Mayores de Salamanca.
 > - 11:00-11:30 María Luisa López-Vidriero (Biblioteca Bodoni. IEMYRhd. USAL) Viabilidades de un Quilatador: Integración del sentido de una colección. Antonio Pascual de Borbón (17-1817).
 
 11:30- 12:00 Pausa / Café
+
 ## Bloque II: Más allá de los libros: Documentación y Colecciones Reales
 > - 12:00-12:30 Juan José Alonso Martín (AGP): Taxonomías, ontologías y otras batallas de la Primera Guerra Mundial.
 > - 12:30-13:00 Javier Rodrigo Del Blanco (Patrimonio Nacional): Documentar las Colecciones Reales o cómo unificar la diversidad.
@@ -21,12 +23,9 @@ Jueves, 23 de junio
 
 ## Bloque IV: De Ontología: Música y Literatura
 > - 16:30-17:00 Amaranta Saguar García (UCM): La tradición iconográfica de Celestina. Un campo de pruebas para una ontología que describa la naturaleza multinivel de las ilustraciones de libros en tiempos de la imprenta manual.
-
-17:00 Pausa / Café
-
-## Bloque V: Documentando el proyecto
-> - 17:30-18:00 Eulogio Miguel Cuesta (Banco de Santander): Un modelo colaborativo para un sistema de documentación de proyectos. Con LaTeX de fondo.
-> - 18:00 Coloquio
+> - 17:00-17:30 Alvaro Torrente (UCM): Hacia una ontología de dominio del universo musical.
+18:00 Pausa / Café
+> - 17:30 Coloquio
 
 19:00h Visita a la Colegiata de Berlanga de Duero
 
