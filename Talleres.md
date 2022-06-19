@@ -24,6 +24,7 @@ Descarga en: https://dgarijo.github.io/Widoco/
 Descarga del programa: https://openrefine.org/download.html
 
 Manual: https://docs.openrefine.org/
+f
 
 # Taller DSPACE 7.2
 
@@ -38,3 +39,10 @@ Hemos puesto a disposición de los participantes y asistentes al Seminiario una 
 Using Dspace: https://wiki.lyrasis.org/display/DSDOC7x/Using+DSpace
 
 Instalación DEMO: http://tecelan.es:4000/home
+
+### IIIF
+## Creating and downloading Annotations
+
+In this tutorial we are going to annotate an image from your own manifest using a very recently released version of the SimpleAnnotationStore. Once we have finished annotating we are going to test viewing and searching your annotations with a public viewer.
+
+https://training.iiif.io/annotations/annotations/annotating.html
