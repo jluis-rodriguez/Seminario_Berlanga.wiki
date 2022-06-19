@@ -9,7 +9,7 @@ Jueves, 23 de junio
 ## Bloque I: Integración virtual de colecciones bibliográficas
 > - 10:00-10:30 Pablo Andrés Escapa (RB): Colecciones dispersas: las crónicas generales manuscritas de la Real Biblioteca y la Biblioteca General Universitaria de Salamanca.
 > - 10:30-11:00 Oscar Lilao Franca (USAL): Los manuscritos de los Colegios Mayores de Salamanca.
-> - 11:00-11:30 María Luisa López-Vidriero (Biblioteca Bodoni. IEMYRhd. USAL) Viabilidades de un Quilatador: Integración del sentido de una colección. Antonio Pascual de Borbón (17-1817).
+> - 11:00-11:30 María Luisa López-Vidriero (Biblioteca Bodoni. IEMYRhd. USAL) Viabilidades de un Quilatador: Integración del sentido de una colección. Antonio Pascual de Borbón (1755-1817).
 
 11:30- 12:00 Pausa / Café
 
@@ -19,7 +19,7 @@ Jueves, 23 de junio
 > - 13:00 Coloquio
 
 ## Bloque III: Manuales Escolares
-> - 16:00-16:30 Gabriela Ossenbach Sauter (UNED), Maite Reig (UNED), Arantxa Blázquez Pérez (UNED). Manes y TextBookCat. Investigación y nuevas herramientas.
+> - 16:00-16:30 Gabriela Ossenbach Sauter (UNED), Maite Reig (UNED), Arantxa Blázquez Pérez (UNED). Manes y International TextBookCat. Investigación y nuevas herramientas.
 
 ## Bloque IV: De Ontología: Música y Literatura
 > - 16:30-17:00 Amaranta Saguar García (UCM): La tradición iconográfica de Celestina. Un campo de pruebas para una ontología que describa la naturaleza multinivel de las ilustraciones de libros en tiempos de la imprenta manual.
