@@ -19,8 +19,10 @@ Gabriela Ossenbach Sauter (UNED)
 Arantxa Blázquez Pérez (UNED)
 
 ### Entidades colaboradoras
-![Patrimonio Nacional](https://www.patrimonionacional.es/themes/custom/patrimonio/images/general/logo_PN_black.svg)
-![LINHD](https://linhd.uned.es/wp-content/uploads/2020/09/LOGOLINHD_02_2108x591.png)
+![image](https://user-images.githubusercontent.com/65656225/174490046-17804728-6ec8-440c-bfc1-e5a1a4f84744.png)
+
+![image](https://user-images.githubusercontent.com/65656225/174489969-0930d215-7577-4413-841e-eb54f7eb309b.png)
+
 
 
 Contacto: [ablazquez@geo.uned.es](mailto:ablazquez@geo.uned.es)
