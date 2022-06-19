@@ -53,3 +53,5 @@ https://github.com/jluis-rodriguez/Seminario_Berlanga/blob/main/Planos_XML_01.xm
 In this tutorial we are going to annotate an image from your own manifest using a very recently released version of the SimpleAnnotationStore. Once we have finished annotating we are going to test viewing and searching your annotations with a public viewer.
 
 https://training.iiif.io/annotations/annotations/annotating.html
+
+Archivo Manifest .json: https://github.com/jluis-rodriguez/Seminario_Berlanga/blob/main/II_1581_p.json
