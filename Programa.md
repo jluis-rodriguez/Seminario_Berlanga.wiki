@@ -24,8 +24,9 @@ Jueves, 23 de junio
 ## Bloque IV: De Ontología: Música y Literatura
 > - 16:30-17:00 Amaranta Saguar García (UCM): La tradición iconográfica de Celestina. Un campo de pruebas para una ontología que describa la naturaleza multinivel de las ilustraciones de libros en tiempos de la imprenta manual.
 > - 17:00-17:30 Alvaro Torrente (UCM): Hacia una ontología de dominio del universo musical.
-18:00 Pausa / Café
 > - 17:30 Coloquio
+
+18:00 Pausa / Café
 
 19:00h Visita a la Colegiata de Berlanga de Duero
 
