@@ -27,6 +27,10 @@ Manual: https://docs.openrefine.org/
 
 Reconciliation service test bench: https://reconciliation-api.github.io/testbench/
 
+Archivos de datos para el taller:
+
+https://github.com/jluis-rodriguez/Seminario_Berlanga/blob/main/Planos_XML_01.xml
+https://github.com/jluis-rodriguez/Seminario_Berlanga/blob/main/FODI_01.xlsx
 
 # Taller DSPACE 7.2
 
@@ -41,11 +45,6 @@ Hemos puesto a disposición de los participantes y asistentes al Seminiario una 
 Using Dspace: https://wiki.lyrasis.org/display/DSDOC7x/Using+DSpace
 
 Instalación DEMO: http://tecelan.es:4000/home
-
-Archivos de datos para el taller:
-
-https://github.com/jluis-rodriguez/Seminario_Berlanga/blob/main/Planos_XML_01.xml
-
 
 ### IIIF
 ## Creating and downloading Annotations
