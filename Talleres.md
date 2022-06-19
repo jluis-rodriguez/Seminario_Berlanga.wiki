@@ -24,7 +24,8 @@ Descarga en: https://dgarijo.github.io/Widoco/
 Descarga del programa: https://openrefine.org/download.html
 
 Manual: https://docs.openrefine.org/
-f
+
+Reconciliation service test bench: https://reconciliation-api.github.io/testbench/
 
 # Taller DSPACE 7.2
 
