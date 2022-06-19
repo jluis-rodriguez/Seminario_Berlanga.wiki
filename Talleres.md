@@ -28,4 +28,6 @@ Manual: https://docs.openrefine.org/
 
 Hemos puesto a disposición de los participantes y asistentes al Seminiario una instalación de DSPACE-72 con la posibilidad de acceso como Administrador global. Tan solo tenéis que solicitarme las claves de acceso.
 
-http://tecelan.es:4000/home
+Using Dspace: https://wiki.lyrasis.org/display/DSDOC7x/Using+DSpace
+
+Instalación DEMO: http://tecelan.es:4000/home
