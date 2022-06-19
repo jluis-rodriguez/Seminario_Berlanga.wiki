@@ -13,6 +13,13 @@ Editor de código como Visual Studio Code
 
 https://code.visualstudio.com/
 
+### WIzard for DOCumenting Ontologies (WIDOCO)
+WIDOCO helps you to publish and create an enriched and customized documentation of your ontology automatically, by following a series of steps in a GUI.
+
+Author: Daniel Garijo Verdejo (@dgarijo)
+
+Descarga en: https://dgarijo.github.io/Widoco/
+
 # Taller OpenRefine
 Descarga del programa: https://openrefine.org/download.html
 
