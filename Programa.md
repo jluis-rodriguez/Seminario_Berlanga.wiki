@@ -3,6 +3,7 @@
 Jueves, 23 de junio
 > - 9:00 – 9:30 Bienvenida y presentación del encuentro: Gabriela Ossenbach Sauter (UNED)
 
+# Jueves, 23 de junio
 ## Bloque 0: Introducción
 > - 9:30-10:00 José Luis Rodríguez Gómez (Patrimonio Nacional): Ante dominios diversos. Tecnologías para la integración.
 
