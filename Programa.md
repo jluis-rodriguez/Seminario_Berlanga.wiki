@@ -1,9 +1,8 @@
 # Miércoles, 22 de junio
 > - 19:30 Bienvenida al CEINCE con visita guiada a cargo de su director el Profesor Agustín Escolano
-Jueves, 23 de junio
-> - 9:00 – 9:30 Bienvenida y presentación del encuentro: Gabriela Ossenbach Sauter (UNED)
 
 # Jueves, 23 de junio
+> - 9:00 – 9:30 Bienvenida y presentación del encuentro: Gabriela Ossenbach Sauter (UNED)
 ## Bloque 0: Introducción
 > - 9:30-10:00 José Luis Rodríguez Gómez (Patrimonio Nacional): Ante dominios diversos. Tecnologías para la integración.
 
