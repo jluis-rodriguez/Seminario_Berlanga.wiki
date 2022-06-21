@@ -50,7 +50,7 @@
 >> - Trabajando con ontologías: Protégé y Omeka S.
 
 ## Taller III: DSPACE 7.2
-> - 12:30-13:00 Almudena Valero Solano y José Luis Rodríguez Gómez (Patrimonio Nacional): En pruebas con DSpace 7.2 en Patrimonio Nacional.
+> - 12:30-13:00 Almudena Valero Solano (Patrimonio Nacional) y José Luis Rodríguez Gómez (Patrimonio Nacional): En pruebas con DSpace 7.2 en Patrimonio Nacional.
 > - 13:00-14:00 Guillermo Castellano Casas (Pandora Gestión Documental). Funcionalidades de DSpace 7.2. Algunos casos de uso.
 >> - Presentación de DSpace: Más allá del dominio bibliográfico.
 >> - Comunidades y jerarquías.
