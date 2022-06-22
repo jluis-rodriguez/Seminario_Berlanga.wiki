@@ -4,11 +4,9 @@ International Interoperability Image (IIIF).
 
 Ontologías de Dominio y Repositorios Institucionales
 
-## Jueves, 23 de junio de 2022
- BLOQUE I: INTEGRACIÓN VIRTUAL DE COLECCIONES BIBLIOGRÁFICAS
+## BLOQUE I: INTEGRACIÓN VIRTUAL DE COLECCIONES BIBLIOGRÁFICAS
 
-### «ANTE DOMINIOS DIVERSOS. LENGUAJES PARA LA INTEGRACIÓN»
-José Luis Rodríguez (Patrimonio Nacional)
+### «ANTE DOMINIOS DIVERSOS. LENGUAJES PARA LA INTEGRACIÓN». José Luis Rodríguez (Patrimonio Nacional)
 
 Los problemas con los que nos encontramos en nuestro trabajo como estudiosos de la historia material de una colección bibliográfica, del sentido de un conjunto de tacos xilográficos, de la diferencia entre culturas escolares en su visión de un determinado aspecto, etc., se plantean en lenguaje natural, que nos permite dar cuenta de esos universos, a veces incluso de forma sublime. 
  
@@ -16,37 +14,31 @@ Lo que planteamos en este Seminario es la traducción a un lenguaje formal, el q
  
 En definitiva, prometemos quedarnos siempre en el imperio del lenguaje, de un conjunto finito de símbolos y reglas que nos permiten construir infinitos enunciados. Y, por supuesto, nada evitará que sea al final el discurso en lenguaje natural y las figuras de la retórica las que nos devuelvan la comprensión más cabal los universos de las disciplinas humanísticas, tal vez y recursivamente, en forma de problema.
 	
-### «COLECCIONES DISPERSAS: LAS CRÓNICAS GENERALES MANUSCRITAS DE LA REAL BIBLIOTECA Y LA BIBLIOTECA GENERAL UNIVERSITARIA DE SALAMANCA»
-Pablo Andrés Escapa (Real Biblioteca)
+### «COLECCIONES DISPERSAS: LAS CRÓNICAS GENERALES MANUSCRITAS DE LA REAL BIBLIOTECA Y LA BIBLIOTECA GENERAL UNIVERSITARIA DE SALAMANCA». Pablo Andrés Escapa (Real Biblioteca)
 
 El fondo manuscrito de crónicas generales repartido actualmente entre la Real Biblioteca y la BGU de Salamanca ha sido objeto de aproximaciones bibliográficas diversas, así como de sucesivas descripciones enmarcadas en la elaboración de los catálogos de fondos correspondientes a las dos instituciones que se reparten este legado. El trabajo inaugural de Menéndez Pidal, que en 1918 describió la colección cuando estaba reunida en la Real Biblioteca, sirvió para acotar el conjunto y dotarle de un valor específico en la reconstrucción de las fuentes para la historiografía medieval española. La devolución en 1954 de una treintena de estas crónicas manuscritas a la BGU de Salamanca supuso la fragmentación física de este fondo y, como consecuencia, su exposición a tratamientos bibliográficos específicos que perdían de vista la consideración global en beneficio de la evaluación particular de cada fondo.  
 
 El contenido de esta intervención repasará la bibliografía esencial y los medios con los que cuentan los investigadores para acceder actualmente a esta colección manuscrita dispersa. El repaso, además de poner en valor este conjunto documental y los recursos hoy disponibles para acercarse a él, servirá para abrir una reflexión sobre las posibilidades que las nuevas tecnologías aplicadas a los fondos bibliográficos podrían ofrecer a la comunidad científica a la hora de abordar una colección temáticamente afín pero físicamente dispersa.
 
-### «LOS MANUSCRITOS DE LOS COLEGIOS MAYORES DE SALAMANCA»
-Óscar Lilao Franca (USAL-IEMYRhd)
+### «LOS MANUSCRITOS DE LOS COLEGIOS MAYORES DE SALAMANCA». Óscar Lilao Franca (USAL-IEMYRhd)
 
 Breve presentación histórica del llamado «fondo colegial» de la Universidad de Salamanca, formado por los manuscritos procedentes de los cuatro colegios mayores que había en la ciudad y que fueron suprimidos por orden de Carlos III a finales del siglo XVIII. Por una parte, se prestará especial atención el hecho de que estas bibliotecas se formaron a su vez reuniendo otras de procedencia privada. Por otro, al hecho de que, al suprimirse, su destino fue la Real Biblioteca, donde fueron consultados por muchos investigadores durante los 150 años que estuvieron en Madrid, antes de volver a Salamanca en 1954. Los dos hechos mencionados, así como que algunos de esos manuscritos colegiales permanecen en la Real Biblioteca y que ambas bibliotecas compartimos fondos con una procedencia común urgen a encontrar herramientas y recursos innovadores que ofrezcan un valor añadido a los investigadores y que permitan reunir, de forma virtual, ejemplares que en el algún momento de la historia ocuparon los mismos anaqueles, ya fuera en instituciones o en bibliotecas privadas.
 
-«VIABILIDADES DE UN QUILATADOR: INTEGRACIÓN DEL SENTIDO DE UNA COLECCIÓN. ANTONIO PASCUAL DE BORBÓN (1755-1817)»
-María Luisa López Vidriero (BILIOTECA BODONI. IEMYRhd. USAL)
+«VIABILIDADES DE UN QUILATADOR: INTEGRACIÓN DEL SENTIDO DE UNA COLECCIÓN. ANTONIO PASCUAL DE BORBÓN (1755-1817)». María Luisa López Vidriero (BILIOTECA BODONI. IEMYRhd. USAL)
 La librería privada del infante Antonio Pascual, importante en número y singular por su contenido, es una peculiaridad del coleccionismo real borbónico español del Antiguo Régimen. Un carácter propio -estudiado para su fondo incunable en La lectura incunable de don Antonio Pascual Borbón ["Con llama que consume y no da pena": El hispanismo integral de Giuseppe Mazzocchi, Pavia, Ibis, 2022, pp. 859-903] y en la actualidad en la investigación en curso sobre su bodoniana que forma parte del Proyecto de Investigación Biblioteca Bodoni- que únicamente la integración virtual de un fondo histórico, escindido primero por disposiciones testamentarias y a continuación por turbulentas y arbitrarias circunstancias políticas del siglo XIX, permite reconstruir con el valor de excepcionalidad cultural con que se fue construyendo a partir de 1765 hasta 1817.
 
 Este caso permite evaluar la potencialidad de la tecnología IIIF como herramienta para integración que se plantea en el taller ya que muestra su operatividad manejando tres fuentes primarias de documentación de diversa tipología confrontadas con la casuística de material de los ejemplares. Los resultados para la comprensión del fenómeno de un coleccionismo concreto y de interpretación histórica de la colección real en sus dos funciones, privada y de estado, no pueden ser más elocuentes.
 
 ## BLOQUE II: MÁS ALLÁ DE LOS LIBROS. DOCUMENTACIÓN Y COLECCIONES REALES.
 
-### «TAXONOMÍAS, ONTOLOGÍAS Y OTRAS BATALLAS DE LA PRIMERA GUERRA MUNDIAL»
-Juan José Alonso Martín (Archivo General de Palacio)
+### «TAXONOMÍAS, ONTOLOGÍAS Y OTRAS BATALLAS DE LA PRIMERA GUERRA MUNDIAL». Juan José Alonso Martín (Archivo General de Palacio)
 
 Desde finales del siglo XX las tecnologías y la aparición de los usuarios digitales han desencadenado cambios en los planteamientos del proceso de descripción archivística, especialmente a nivel teórico y metodológico, que han influido en tanto en la representación como en el acceso a la información. En este sentido, el Consejo Internacional de Archivos ha elaborado un modelo conceptual denominado Records in Contexts (ICA RiC), dividido en dos partes: RiC-CM para la descripción archivística y RiC-O, ontología ligada al modelo conceptual. El objetivo de RiC es conciliar e integrar las cuatro normas internacionales ya existentes: ISAD(G), ISAAR(CPF), ISDF e ISDIAH. Este modelo pretende proporcionar un entorno global que facilite la completa interoperabilidad de las descripciones archivísticas en la web semántica.
 
 El Archivo General de Palacio ha llevado a cabo un proyecto de descripción y digitalización relativo a las series documentales de la Oficina de la Guerra Europea creada en el Palacio Real de Madrid para gestionar peticiones de ayuda humanitaria durante la Primera Guerra Mundial. El planteamiento metodológico está enfocado a la publicación de todos sus contenidos en la web semántica, que permitirá la búsqueda por distintas vías: personas, familias o instituciones, documentos, mapas, batallas o líneas de tiempo.  Este proyecto ha sentado las bases para la futura publicación del conjunto de descripciones archivísticas del Archivo General de Palacio y de la Red de Archivos de Patrimonio Nacional, y en el que se podrán interrelacionar el conjunto de bienes histórico-artísticos y el patrimonio bibliográfico que conforman las Colecciones Reales.
 
+###  «DOCUMENTAR LAS COLECCIONES REALES O CÓMO UNIFICAR LA DIVERSIDAD». Javier Rodrigo del Blanco (Patrimonio Nacional)
 
-
-###  «DOCUMENTAR LAS COLECCIONES REALES O CÓMO UNIFICAR LA DIVERSIDAD»
-Javier Rodrigo del Blanco (Patrimonio Nacional)
 Las Colecciones Reales, por su diversidad, pueden ser tomadas como ejemplo de la dificultad que entraña la correcta documentación de fondos museísticos, entendidos estos como todos aquellos bienes muebles con valor cultural que no se incluyen en los sistemas documentales de archivos y bibliotecas. En efecto, un fondo museístico puede formar parte de cualquiera de las múltiples categorías patrimoniales que conocemos (patrimonio arqueológico, arquitectónico, artístico -Bellas Artes y artes industriales-, científico-técnico, etnográfico, militar, natural…, incluso del patrimonio bibliográfico o del documental), cada uno de ellos con sus peculiaridades a la hora de ser documentado.
 
 Se ha intentado en diversas ocasiones la unificación documental para el registro, inventario y catalogación de estos fondos, destacando en este sentido las conocidas como Instrucciones de Navascués (1942). Su traducción al ámbito informático, con algunas variantes, ha sido DOMUS, sistema impulsado desde el Ministerio de Cultura y Deporte. Además, ya no se trata solo de documentar los objetos, sino también las gestiones que se hacen con ellos: analizar, restaurar, reproducir, prestar, depositar, trasladar… Y todo ello sin olvidar que la divulgación de contenidos es otra necesidad a la que deben dar respuesta los sistemas documentales actuales.
@@ -56,11 +48,7 @@ Por distintos motivos, Patrimonio Nacional tiene ante sí una ingente tarea para
 
 
 ## BLOQUE III: MANUALES ESCOLARES
-### «MANES E INTERNATIONAL TEXTBOOKCAT. INVESTIGACIÓN Y NUEVAS HERRAMIENTAS»
-
-Gabriela Ossenbach Sauter (UNED. Directora del Centro de Investigación MANES) 
-Maite Reig Carriedo (UNED)
-Arantxa Blázquez Pérez (UNED)
+### «MANES E INTERNATIONAL TEXTBOOKCAT. INVESTIGACIÓN Y NUEVAS HERRAMIENTAS» Gabriela Ossenbach Sauter (UNED. Directora del Centro de Investigación MANES), Maite Reig Carriedo (UNED), Arantxa Blázquez Pérez (UNED)
 
 El Centro de Investigación MANES, que tiene su sede en el Departamento de Historia de la Educación y Educación Comparada de la UNED, se dedica desde 1992 al estudio de los textos escolares editados en España, Portugal y América Latina desde principios del siglo XIX (desde el origen de los sistemas educativos nacionales). Entre las actividades que ha llevado a cabo MANES cabe mencionar una extensa base de datos de textos escolares (Base de Datos MANES) y un fondo especial de textos escolares que está albergado en la Biblioteca Central de la UNED (Fondo MANES), que cuenta hasta la fecha con unos 8000 volúmenes.
 
@@ -72,15 +60,13 @@ En segundo lugar, en la ponencia se explicará cómo más recientemente la base 
 
 ## BLOQUE IV: DE ONTOLOGÍA. MÚSICA Y LITERATURA
 
-###  «LA TRADICIÓN ICONOGRÁFICA DE CELESTINA. UN CAMPO DE PRUEBAS PARA UNA ONTOLOGÍA QUE DESCRIBA LA NATURALEZA MULTINIVEL DE LAS ILUSTRACIONES DE LIBROS EN TIEMPOS DE LA IMPRENTA MANUAL»
-Amaranta Saguar García (UCM)
+###  «LA TRADICIÓN ICONOGRÁFICA DE CELESTINA. UN CAMPO DE PRUEBAS PARA UNA ONTOLOGÍA QUE DESCRIBA LA NATURALEZA MULTINIVEL DE LAS ILUSTRACIONES DE LIBROS EN TIEMPOS DE LA IMPRENTA MANUAL». Amaranta Saguar García (UCM)
 
 Las ilustraciones de las ediciones producidas en tiempos de la imprenta manual son objetos de estudio con una dimensión material (la pieza con la que se produce la impresión, que varía con el uso y el tiempo), múltiples manifestaciones físicas (cada impresión producida con dicha pieza, única debido al desgaste y a las características de producción de la imprenta manual) e ideales (la reducción de todas las impresiones de la misma ilustración en cada ejemplar de una misma edición a una sola ilustración que idealmente representa a todas), y un componente abstracto de relación con el texto al que acompañan (variable debido a las prácticas de reaprovechamiento de materiales y a las diferencias entre ediciones en lo que a la posición de las ilustraciones se refiere), que a la vez responden a una serie de convenciones visuales, composicionales y estéticas que les añaden significado y, además, mantienen entre sí complicadas relaciones de influencia, imitación, falsificación, copia, recreación y reinterpretación. En un primer momento, las ontologías se prestan especialmente bien para reflejar de una manera lógica esta complejidad y la relación que guarda con los materiales impresorios, el libro como objeto, la historia editorial de un texto, su recepción y las redes de impresores. Para poner a prueba su idoneidad y descubrir sus limitaciones, se ha concebido y aplicado una ontología posible a las bien estudiadas ilustraciones de Celestina. Esta experiencia será el objeto de esta comunicación.
 
 
 
-### «HACIA UNA ONTOLOGÍA GENERAL DE LA MÚSICA»
-Álvaro Torrente Sánchez-Guisande (UCM)
+### «HACIA UNA ONTOLOGÍA GENERAL DE LA MÚSICA». Álvaro Torrente Sánchez-Guisande (UCM)
 
 La sistematización del lenguaje en el mundo digital se ha desarrollado en los últimos 40 años en paralelo al desarrollo de la tecnología en el ámbito de las músicas populares, en especial en el ámbito anglosajón. Por este motivo los conceptos angulares del sistema son el “artista” (entendido como el intérprete de una pieza) y la “canción” (o más exactamente la “pista/track”). Estos dos conceptos resultan difícilmente asimilables a la mayor parte de la música culta, en la que resultan esenciales las ideas de “compositor” y “obra”.
 
